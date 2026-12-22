@@ -31,7 +31,7 @@ smartcampus/
 ├── compose.yaml                # API + PostgreSQL + volumes + healthchecks
 └── Jenkinsfile                 # Pipeline CI/CD
 ```
-
+teste
 ## API REST
 
 | Méthode | Route             | Auth | Description                          |
