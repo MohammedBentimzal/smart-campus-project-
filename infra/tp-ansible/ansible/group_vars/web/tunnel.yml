@@ -1,0 +1,4 @@
+---
+ansible_ssh_extra_args: "-R 1080"
+apt_env:
+  http_proxy: socks5h://127.0.0.1:1080

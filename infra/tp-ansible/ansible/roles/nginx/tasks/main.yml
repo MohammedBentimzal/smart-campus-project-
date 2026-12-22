@@ -4,6 +4,7 @@
     name: nginx
     state: present
     update_cache: true
+  environment: "{{ apt_env }}"
 
 - name: Démarrer Nginx
   ansible.builtin.service:

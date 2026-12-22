@@ -20,7 +20,8 @@ resource "docker_image" "noeud" {
   name = "smartcampus-noeud:1.0"
 
   build {
-    context = "${path.module}/noeud"
+    context      = "${path.module}/noeud"
+    network_mode = "host"
   }
 
   triggers = {
@@ -35,6 +36,7 @@ resource "docker_container" "web" {
   name     = each.key
   hostname = each.key
   image    = docker_image.noeud.image_id
+  restart  = "unless-stopped"
 
   ports {
     internal = 22

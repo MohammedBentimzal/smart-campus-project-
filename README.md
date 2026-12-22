@@ -159,7 +159,9 @@ ansible-playbook site.yml
 
 Le mot de passe de la base est chiffré dans `group_vars/web/vault.yml`
 (`ansible-vault view group_vars/web/vault.yml`). `.vault_pass` et `hosts.ini` ne sont
-pas versionnés. Les ports 8081/8082 sont les mêmes que ceux du TP6 : détruire l'un
+pas versionnés. Les serveurs passent par la connexion SSH d'Ansible pour joindre les
+dépôts apt (`group_vars/web/tunnel.yml`) : aucune règle de pare-feu n'est nécessaire
+sur le poste. Les ports 8081/8082 sont les mêmes que ceux du TP6 : détruire l'un
 avant de lancer l'autre.
 
 Le pipeline `infra/tp-ansible/Jenkinsfile` enchaîne les deux étapes ; il attend les
