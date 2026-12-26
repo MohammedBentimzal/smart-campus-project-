@@ -1,20 +1,23 @@
-FROM node:22-slim 
+FROM node:22-slim
 
-WORKDIR /frontend 
+WORKDIR /frontend
 
 COPY package*.json ./
 
 RUN npm ci
-#npm ci:clean install,package.json and package lock needs to have the same dependencies 
-#while npm install can update package lock but npmci return an error   
+
 COPY . .
-#why we use the first copy if we'll copoy everything anyway 
-#because docker uses caching if there's no change in package.json it'll pass directly to copy the code changes 
+
+# Define API URL during build time
+ARG API_URL=http://api:8080
+
+ENV API_URL=${API_URL}
+
+RUN npm run build
 
 EXPOSE 3000
 
-CMD ["npm", "run", "dev", "--", "--hostname", "0.0.0.0"]
-
+CMD ["npm", "start"]
 #react is a js library it makes u devide interface into reusable component 
 #while next.js :is a react framework with additional features like:
     #pages routing #backend api endpoints #
