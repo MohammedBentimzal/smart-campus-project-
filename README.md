@@ -1,5 +1,5 @@
 # SmartCampus
-teestt
+teestttt
 Plateforme universitaire de réservation de salles — MVP.
 
 - `backend/` : API REST **Node.js / Express / SQLite ou PostgreSQL** (JWT)
