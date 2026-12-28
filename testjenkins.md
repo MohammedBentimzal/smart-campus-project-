@@ -1,1 +1,1 @@
-add this to test jenkins pipeline 
+add this to test jenkins pipeline , adding credential of acr to jenkins 
