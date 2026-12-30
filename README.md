@@ -167,7 +167,7 @@ avant de lancer l'autre.
 Le pipeline `infra/tp-ansible/Jenkinsfile` enchaîne les deux étapes ; il attend les
 identifiants Jenkins `smartcampus-ssh` (clé SSH, compte `deploy`) et `vault-pass`
 (fichier secret).
-
+test devsecos
 ## Déclenchement automatique
 
 Le job Jenkins `smartcampus-pipeline` est configuré avec un trigger **Poll SCM**
