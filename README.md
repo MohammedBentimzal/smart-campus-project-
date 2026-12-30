@@ -177,7 +177,7 @@ pipeline dès qu'un nouveau commit apparaît sur `main`.
 Polling vérifié toutes les minutes (`* * * ***** *`).
 Testing GitHub Webhook with Jenkins
 Testing GitHub Webhook with Jenkins AFTER FIXING NGROK SHUTDOWN
-..............
+................
 # REACT VS NEXT 
 # CLIENT SERVER RENDERING VS SERVER SIDE RENDERING 
 # CSR :
