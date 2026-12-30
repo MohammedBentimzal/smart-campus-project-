@@ -17,7 +17,7 @@ pipeline {
         GITOPS_URL = 'https://github.com/MohammedBentimzal/smartcampus-gitops.git'
 
         GITLEAKS_IMAGE = 'ghcr.io/gitleaks/gitleaks:v8.30.1'
-        SEMGREP_IMAGE = 'semgrep/semgrep:1.190.0'
+        SEMGREP_IMAGE = 'semgrep/semgrep:latest'
         TRIVY_IMAGE = 'ghcr.io/aquasecurity/trivy:0.77.0'
 
         CI = 'true'
