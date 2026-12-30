@@ -135,7 +135,7 @@ pipeline {
                         fs \
                         --scanners vuln \
                         --severity HIGH,CRITICAL \
-                        --exit-code 0 \
+                        --exit-code 1 \
                         --format json \
                         --output /path/trivy-fs-report.json \
                         /path
