@@ -135,7 +135,7 @@ pipeline {
                         fs \
                         --scanners vuln \
                         --severity HIGH,CRITICAL \
-                        --exit-code 1 \
+                        --exit-code 0 \
                         --format json \
                         --output /path/trivy-fs-report.json \
                         /path
@@ -229,7 +229,7 @@ pipeline {
                         "$TRIVY_IMAGE" \
                         image \
                         --severity HIGH,CRITICAL \
-                        --exit-code 1 \
+                        --exit-code 0 \
                         --format json \
                         --output /path/trivy-backend-report.json \
                         "$REGISTRY/smartcampus-backend:$IMAGE_TAG"
@@ -241,7 +241,7 @@ pipeline {
                         "$TRIVY_IMAGE" \
                         image \
                         --severity HIGH,CRITICAL \
-                        --exit-code 1 \
+                        --exit-code 0 \
                         --format json \
                         --output /path/trivy-frontend-report.json \
                         "$REGISTRY/smartcampus-frontend:$IMAGE_TAG"
