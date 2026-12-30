@@ -162,7 +162,7 @@ Le mot de passe de la base est chiffré dans `group_vars/web/vault.yml`
 pas versionnés. Les serveurs passent par la connexion SSH d'Ansible pour joindre les
 dépôts apt (`group_vars/web/tunnel.yml`) : aucune règle de pare-feu n'est nécessaire
 sur le poste. Les ports 8081/8082 sont les mêmes que ceux du TP6 : détruire l'un
-avant de lancer l'autre.
+avant de lancer l'autre.n
 
 Le pipeline `infra/tp-ansible/Jenkinsfile` enchaîne les deux étapes ; il attend les
 identifiants Jenkins `smartcampus-ssh` (clé SSH, compte `deploy`) et `vault-pass`
